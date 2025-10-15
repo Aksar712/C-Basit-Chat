@@ -1,0 +1,14 @@
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\bin\Debug\net8.0\ChatSunucu.exe
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\bin\Debug\net8.0\ChatSunucu.deps.json
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\bin\Debug\net8.0\ChatSunucu.runtimeconfig.json
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\bin\Debug\net8.0\ChatSunucu.dll
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\bin\Debug\net8.0\ChatSunucu.pdb
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\obj\Debug\net8.0\ChatSunucu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\obj\Debug\net8.0\ChatSunucu.AssemblyInfoInputs.cache
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\obj\Debug\net8.0\ChatSunucu.AssemblyInfo.cs
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\obj\Debug\net8.0\ChatSunucu.csproj.CoreCompileInputs.cache
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\obj\Debug\net8.0\ChatSunucu.dll
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\obj\Debug\net8.0\refint\ChatSunucu.dll
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\obj\Debug\net8.0\ChatSunucu.pdb
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\obj\Debug\net8.0\ChatSunucu.genruntimeconfig.cache
+C:\Users\AKSAR\source\repos\ChatUygulaması\ChatSunucu\obj\Debug\net8.0\ref\ChatSunucu.dll

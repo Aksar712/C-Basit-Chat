@@ -1,0 +1,14 @@
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\bin\Debug\net8.0\Chat.exe
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\bin\Debug\net8.0\Chat.deps.json
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\bin\Debug\net8.0\Chat.runtimeconfig.json
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\bin\Debug\net8.0\Chat.dll
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\bin\Debug\net8.0\Chat.pdb
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\obj\Debug\net8.0\Chat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\obj\Debug\net8.0\Chat.AssemblyInfoInputs.cache
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\obj\Debug\net8.0\Chat.AssemblyInfo.cs
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\obj\Debug\net8.0\Chat.csproj.CoreCompileInputs.cache
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\obj\Debug\net8.0\Chat.dll
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\obj\Debug\net8.0\refint\Chat.dll
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\obj\Debug\net8.0\Chat.pdb
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\obj\Debug\net8.0\Chat.genruntimeconfig.cache
+C:\Users\AKSAR\source\repos\ChatUygulaması\Chat\obj\Debug\net8.0\ref\Chat.dll
